@@ -1,0 +1,23 @@
+{
+  "Football": {
+    "total_bets": 6,
+    "total_stake": 83,
+    "total_payout": 95,
+    "margin": -14.46,
+    "win_rate": 50.0
+  },
+  "Horse Racing": {
+    "total_bets": 5,
+    "total_stake": 125,
+    "total_payout": 80,
+    "margin": 36.0,
+    "win_rate": 40.0
+  },
+  "Tennis": {
+    "total_bets": 4,
+    "total_stake": 60,
+    "total_payout": 50,
+    "margin": 16.67,
+    "win_rate": 50.0
+  }
+}
